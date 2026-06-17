@@ -1,0 +1,2 @@
+mahitha,101,Standard,1500.0
+Mahitha,301,Suite,4000.0
